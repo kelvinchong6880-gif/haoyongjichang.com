@@ -23,9 +23,9 @@ export interface Airport {
   plans: Plan[];
 }
 
-export const UPDATED = '2026-10-30';
-export const UPDATED_LABEL = '2026 年 10 月 30 日';
-export const UPDATED_MONTH = '2026年10月';
+export const UPDATED = '2026-11-23';
+export const UPDATED_LABEL = '2026 年 11 月 23 日';
+export const UPDATED_MONTH = '2026年11月';
 /** 标题里的“（10月更新）”，跟随 UPDATED 自动变化 */
 export const UPDATED_TAG = `（${+UPDATED.slice(5, 7)}月更新）`;
 export const SITE = 'https://haoyongjichang.com';
