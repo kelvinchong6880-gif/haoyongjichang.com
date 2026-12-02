@@ -45,7 +45,7 @@ pages_data = {
             </div>
             <h3>电子邮件</h3>
             <p>如果您需要发送详细的测试报告、附件，或者不方便使用即时通讯软件，可以通过发送电子邮件联系我们。</p>
-            <a href="mailto:kelvinchong6880@gmail.com" class="cc-btn">kelvinchong6880@gmail.com</a>
+            <a href="mailto:haoyongjichang001@gmail.com" class="cc-btn">haoyongjichang001@gmail.com</a>
           </div>
         </div>
         
@@ -80,7 +80,7 @@ pages_data = {
         <p>如果您对本隐私政策有任何疑问，请通过以下方式联系我们：</p>
         <ul>
           <li>Telegram: <a href="https://t.me/kelvin8chong" target="_blank">@kelvin8chong</a></li>
-          <li>Email: <a href="mailto:kelvinchong6880@gmail.com">kelvinchong6880@gmail.com</a></li>
+          <li>Email: <a href="mailto:haoyongjichang001@gmail.com">haoyongjichang001@gmail.com</a></li>
         </ul>
         """
     },
